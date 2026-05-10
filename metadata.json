@@ -1,0 +1,6 @@
+{
+  "name": "BWOS - Bangladesh Weather Observation System",
+  "description": "Localized Rain & Thunder alerts for Bangladesh, featuring AI-powered meteorologist insights for phenomena like Kalbaishakhi and Monsoon rainfall.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
